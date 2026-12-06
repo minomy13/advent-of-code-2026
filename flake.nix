@@ -1,12 +1,11 @@
 {
-  description = "Development environment for Rogue Mansion";
+  description = "Development environment for Advent of Code 2026";
 
   inputs.nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
 
   outputs =
     { ... }@inputs:
     let
-
       supportedSystems = [
         "x86_64-linux"
         "aarch64-linux"
